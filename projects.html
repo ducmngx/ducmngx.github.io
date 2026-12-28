@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projects · Duc M. Nguyen</title>
+    <script>(function () { var t; try { t = localStorage.getItem('theme'); } catch (e) {} if (!t) { t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; } document.documentElement.setAttribute('data-theme', t); })();</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+    <link rel="stylesheet" href="assets/css/site.css">
+</head>
+
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <img class="avatar" src="images/ducmnguyen.jpg" alt="Duc M. Nguyen with the Fetch robot">
+            <div class="name">Duc (Aaron) M. Nguyen</div>
+            <p class="role">PhD Student · <a href="https://cs.gmu.edu/" target="_blank">CS@GMU</a></p>
+            <ul class="nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="publications.html">Publications</a></li>
+                <li><a class="active" href="projects.html">Projects</a></li>
+                <li><a href="assets/files/CV_main.pdf" target="_blank">CV</a></li>
+            </ul>
+            <div class="socials">
+                <a href="https://github.com/ducmngx" target="_blank" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://scholar.google.com/citations?hl=en&authuser=2&user=7U1cbW0AAAAJ" target="_blank" aria-label="Google Scholar" title="Google Scholar"><i class="fa-solid fa-graduation-cap"></i></a>
+                <a href="https://www.linkedin.com/in/mducnguyen" target="_blank" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://twitter.com/ducmngx" target="_blank" aria-label="X / Twitter" title="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://www.youtube.com/channel/UCICSZo8dLrr-xUQJQ7of8ZA" target="_blank" aria-label="YouTube" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="index.html#contact" aria-label="Email" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                <button class="theme-toggle" type="button" aria-label="Toggle dark mode"></button>
+            </div>
+        </aside>
+
+        <main class="content">
+            <h1 class="page-title">Projects</h1>
+            <p class="page-lead">Systems I've built on real robots and beyond.</p>
+
+            <!-- Media: images/projects/<slug>.mp4 + <slug>_poster.jpg, or <slug>.gif/.png -->
+
+            <div class="pub-card">
+                <div class="pub-media">
+                    <span class="badge-venue">Multi-Robot</span>
+                    <video muted loop playsinline preload="none" data-autoplay poster="images/projects/fleet_poster.jpg">
+                        <source src="images/projects/fleet.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="pub-info">
+                    <span class="title">Heterogeneous Multi-Robot Fleet Management for Indoor Tasks</span>
+                    <span class="stack">ROS 2 · Nav2 · Gazebo · Supabase / PostgreSQL</span>
+                    <span class="summary">A robot-agnostic agent layer lets Boston Dynamics Spot and AgileX Scout Mini share a workspace,
+                        with capability-based task assignment, automatic fallback, and peer-to-peer HELP tickets
+                        (e.g., one robot opening a door for another). Validated in a LiDAR-built multi-floor office
+                        digital twin and monitored from a real-time web console.</span>
+                </div>
+            </div>
+
+            <div class="pub-card">
+                <div class="pub-media">
+                    <span class="badge-venue">Mobile Manipulation</span>
+                    <video muted loop playsinline preload="none" data-autoplay poster="images/projects/spot-studio_poster.jpg">
+                        <source src="images/projects/spot-studio.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="pub-info">
+                    <span class="title">Open-Vocabulary Mobile Manipulation &amp; 3D Control Studio for Spot</span>
+                    <span class="stack">FastAPI · Three.js · PyTorch · YOLOE</span>
+                    <span class="summary">A browser-based 3D studio streams live point clouds, cameras and poses from a physical Spot.
+                        It supports click-to-target manipulation, open-vocabulary pick-and-place, GraphNav and
+                        map-free navigation, and a multi-operator safety layer with a software E-Stop.</span>
+                </div>
+            </div>
+
+            <div class="pub-card">
+                <div class="pub-media">
+                    <span class="badge-venue">Language Models</span>
+                    <img class="figure" src="images/projects/edlm.png" alt="Energy-based diffusion language model" loading="lazy">
+                </div>
+                <div class="pub-info">
+                    <span class="title">Energy-Based Diffusion Language Models for BabyLM</span>
+                    <span class="stack">PyTorch · Discrete Diffusion · Contrastive Learning</span>
+                    <span class="summary">Combines discrete diffusion with sequence-level energy functions to improve sentence
+                        well-formedness on the 10M-word BabyLM track, compared against autoregressive and standard
+                        diffusion baselines.</span>
+                </div>
+            </div>
+
+            <div class="pub-card">
+                <div class="pub-media">
+                    <span class="badge-venue">Data Engineering</span>
+                    <img class="figure" src="images/projects/linkedin-etl.png" alt="LinkedIn job tracking pipeline" loading="lazy">
+                </div>
+                <div class="pub-info">
+                    <span class="title">LinkedIn Job Posts Tracking</span>
+                    <span class="stack">Python · MySQL · AWS EC2 · NER</span>
+                    <span class="summary">An ETL pipeline scrapes LinkedIn job posts into a star-schema MySQL database on EC2,
+                        extracts requirements with regex and NER, and recommends jobs by matching them against a
+                        user's resume.</span>
+                </div>
+            </div>
+        </main>
+    </div>
+    <footer class="footer">© <span data-year></span> Duc M. Nguyen</footer>
+    <script src="assets/js/site.js"></script>
+</body>
+
+</html>

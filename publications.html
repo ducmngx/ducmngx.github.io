@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Publications · Duc M. Nguyen</title>
+    <script>(function () { var t; try { t = localStorage.getItem('theme'); } catch (e) {} if (!t) { t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; } document.documentElement.setAttribute('data-theme', t); })();</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+    <link rel="stylesheet" href="assets/css/site.css">
+</head>
+
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <img class="avatar" src="images/ducmnguyen.jpg" alt="Duc M. Nguyen with the Fetch robot">
+            <div class="name">Duc (Aaron) M. Nguyen</div>
+            <p class="role">PhD Student · <a href="https://cs.gmu.edu/" target="_blank">CS@GMU</a></p>
+            <ul class="nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="publications.html">Publications</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="assets/files/CV_main.pdf" target="_blank">CV</a></li>
+            </ul>
+            <div class="socials">
+                <a href="https://github.com/ducmngx" target="_blank" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://scholar.google.com/citations?hl=en&authuser=2&user=7U1cbW0AAAAJ" target="_blank" aria-label="Google Scholar" title="Google Scholar"><i class="fa-solid fa-graduation-cap"></i></a>
+                <a href="https://www.linkedin.com/in/mducnguyen" target="_blank" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://twitter.com/ducmngx" target="_blank" aria-label="X / Twitter" title="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://www.youtube.com/channel/UCICSZo8dLrr-xUQJQ7of8ZA" target="_blank" aria-label="YouTube" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="index.html#contact" aria-label="Email" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                <button class="theme-toggle" type="button" aria-label="Toggle dark mode"></button>
+            </div>
+        </aside>
+
+        <main class="content">
+            <h1 class="page-title">Publications</h1>
+            <p class="page-lead">Robot safety, failure-aware planning, social navigation and human-robot collaboration.
+                Full list on <a href="https://scholar.google.com/citations?hl=en&authuser=2&user=7U1cbW0AAAAJ" target="_blank">Google Scholar</a>.</p>
+            <div class="jump">
+                <a class="chip" href="#review">Preprints &amp; Under Review</a>
+                <a class="chip" href="#published">Published</a>
+                <a class="chip" href="#other">Other</a>
+            </div>
+
+            <!-- Media: images/pubs/<slug>.mp4 + <slug>_poster.jpg, or replace <video> with
+                 <img src="images/pubs/<slug>.gif" loading="lazy">. Missing files show a placeholder. -->
+
+            <h2 class="pub-section" id="review">Preprints &amp; Under Review <span class="count">6</span></h2>
+
+            <div class="pub-card">
+                <div class="pub-media">
+                    <span class="badge-venue review">ICRA 2027 · Under Review</span>
+                    <video muted loop playsinline preload="none" data-autoplay poster="images/pubs/failure-impact_poster.jpg">
+                        <source src="images/pubs/failure-impact.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="pub-info">
+                    <span class="title">Learning Failure-Impact Representations via Physical Fault Injection</span>
+                    <span class="meta"><b>D. M. Nguyen</b>, X. Xiao</span>
+                    <span class="summary">Injects physical faults in MuJoCo to learn how robot failures impact their surroundings, enabling failure-aware motion planning.</span>
+                    <!-- TODO: links -->
+                </div>
+            </div>
+
+            <div class="pub-card">
+                <div class="pub-media">
+                    <span class="badge-venue review">ICRA 2027 · Under Review</span>
+                    <video muted loop playsinline preload="none" data-autoplay poster="images/pubs/a2f_poster.jpg">
+                        <source src="images/pubs/a2f.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="pub-info">
+                    <span class="title">A2F: Architecture-Inspired Evidence for Target-Conditioned Frontier Selection</span>
+                    <span class="meta">C. Wu, <b>D. M. Nguyen</b></span>
+                    <span class="summary">Uses architectural cues of indoor spaces as evidence for choosing which frontier to explore when searching for a target.</span>
+                    <!-- TODO: links -->
+                </div>
+            </div>
+
+            <div class="pub-card">
+                <div class="pub-media">
+                    <span class="badge-venue review">ICRA 2027 · Under Review</span>
+                    <video muted loop playsinline preload="none" data-autoplay poster="images/pubs/rwd_poster.jpg">
+                        <source src="images/pubs/rwd.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="pub-info">
+                    <span class="title">RWD: Toward Real-World Deployment and Long-Term Evaluation of Social Navigation Systems</span>
+                    <span class="meta">N. Le, <b>D. M. Nguyen</b>, R. Wang, R. Bhadange, A. Card, X. Xiao</span>
+                    <span class="summary">Deploys social navigation systems in real human-populated spaces and evaluates them over the long term.</span>
+                    <!-- TODO: links -->
+                </div>
+            </div>
+
+            <div class="pub-card">
+                <div class="pub-media">
+                    <span class="badge-venue review">In Preparation</span>
+                    <img class="figure" src="https://fim-nav.github.io/static/images/overview.png" alt="FIM-Nav overview" loading="lazy">
+                </div>
+                <div class="pub-info">
+                    <span class="title">FIM-Nav: Failure-Impact Mitigation for Legged Robot Navigation via Anticipatory Planning</span>
+                    <!-- TODO: authors -->
+                    <span class="summary">Imagines how a leg failure would play out for each candidate command and steers the planner
+                        toward commands whose failures cause little harm. Runs on Unitree Go2, with transfer to the G1 humanoid.</span>
+                    <span class="pub-links">
+                        <a href="https://fim-nav.github.io/" target="_blank"><i class="fa-solid fa-globe"></i> project page</a>
+                        <a href="https://fim-nav.github.io/demos/fim_nav_demo.html" target="_blank"><i class="fa-solid fa-play"></i> try the demo</a>
+                    </span>
+                </div>
+            </div>
+
+            <div class="pub-card">
+                <div class="pub-media">
+                    <span class="badge-venue review">IJRR · Under Review</span>
+                    <img class="figure" src="images/pubs/acme.jpg" alt="Map of ACME data-collection sites around the world" loading="lazy">
+                </div>
+                <div class="pub-info">
+                    <span class="title">ACME: A Multi-Cultural, Multi-Embodiment Social-Navigation Dataset</span>
+                    <span class="meta">S. R. Marpally, A. Wang, A. Ghotavadekar, … , <b>D. M. Nguyen</b>, … , X. Xiao, C. Mavrogiannis, H. Soh</span>
+                    <span class="summary">A large multi-modal social-navigation dataset collected across 8 sites in 5 countries with 7 robot embodiments.</span>
+                    <span class="pub-links">
+                        <a href="https://arxiv.org/abs/2607.21964" target="_blank"><i class="fa-regular fa-file-lines"></i> paper</a>
+                    </span>
+                </div>
+            </div>
+
+            <div class="pub-card">
+                <div class="pub-media">
+                    <span class="badge-venue review">arXiv 2026</span>
+                    <img class="figure" src="images/pubs/behavior-1k.jpg" alt="BEHAVIOR-1K evaluation" loading="lazy">
+                </div>
+                <div class="pub-info">
+                    <span class="title">What Actually Matters? A Paired Evaluation of Inference Settings for π<sub>0.5</sub> on BEHAVIOR-1K</span>
+                    <span class="meta">R. Hammele, S. Huber, M. Nazeri, A. Payandeh, A. T. Card, <b>D. M. Nguyen</b>, A. Pokhrel, D. Song, X. Xiao, S. Pirk</span>
+                    <span class="summary">A paired evaluation of inference and data-collection strategies for a vision-language-action model across all 100 BEHAVIOR-1K household tasks.</span>
+                    <span class="pub-links">
+                        <a href="https://arxiv.org/abs/2610.37917" target="_blank"><i class="fa-regular fa-file-lines"></i> paper</a>
+                    </span>
+                </div>
+            </div>
+
+            <h2 class="pub-section" id="published">Published <span class="count">7</span></h2>
+
+            <div class="pub-card">
+                <div class="pub-media">
+                    <span class="badge-venue">IROS 2026</span>
+                    <img class="figure" src="images/pubs/humembr.jpg" alt="HUMEMBR memory-based navigation overview" loading="lazy">
+                </div>
+                <div class="pub-info">
+                    <span class="title">HUMEMBR: Learning Human Routines for Predictive Embodied Navigation</span>
+                    <span class="meta">S. Huber, K. Pelzer, <b>D. M. Nguyen</b>, X. Xiao, S. Pirk <span class="venue">— IROS 2026</span></span>
+                    <span class="summary">Learns the routines of people in a space so a robot can predict where they will be and navigate ahead of time.</span>
+                    <span class="pub-links">
+                        <a href="https://arxiv.org/abs/2606.30404" target="_blank"><i class="fa-regular fa-file-lines"></i> paper</a>
+                    </span>
+                </div>
+            </div>
+
+            <div class="pub-card">
+                <div class="pub-media">
+                    <span class="badge-venue">ICRA 2026</span>
+                    <img class="figure" src="images/pubs/failing-gracefully.jpg" alt="Fetch robot choosing a safer path past a person" loading="lazy">
+                </div>
+                <div class="pub-info">
+                    <span class="title">Failing Gracefully: Mitigating Impact of Inevitable Robot Failures</span>
+                    <span class="meta"><b>D. M. Nguyen</b>, S. A. Ghani, A. Marshall, A. Andreyev, G. J. Stein, X. Xiao <span class="venue">— ICRA 2026</span></span>
+                    <span class="summary">When a failure can't be avoided, the robot plans to limit the damage it causes to its surroundings.</span>
+                    <span class="pub-links">
+                        <a href="https://arxiv.org/abs/2608.05313" target="_blank"><i class="fa-regular fa-file-lines"></i> paper</a>
+                    </span>
+                </div>
+            </div>
+
+            <div class="pub-card">
+                <div class="pub-media">
+                    <span class="badge-venue">RA-L 2025</span>
+                    <img class="figure" src="images/pubs/anticipatory-tamp.jpg" alt="Anticipatory task and motion planning example" loading="lazy">
+                </div>
+                <div class="pub-info">
+                    <span class="title">Anticipatory Task and Motion Planning: Improved Rearrangement in Persistent Continuous-Space Environments</span>
+                    <span class="meta">R. Dhakal, <b>D. M. Nguyen</b>, T. Silver, X. Xiao, G. J. Stein <span class="venue">— IEEE RA-L 2025</span></span>
+                    <span class="summary">Anticipates future tasks during rearrangement, leaving the environment in a state that makes later tasks cheaper.</span>
+                    <span class="pub-links">
+                        <a href="https://arxiv.org/abs/2407.13694" target="_blank"><i class="fa-regular fa-file-lines"></i> paper</a>
+                    </span>
+                </div>
+            </div>
+
+            <div class="pub-card">
+                <div class="pub-media">
+                    <span class="badge-venue">IROS 2025</span>
+                    <img class="figure" src="images/pubs/cotransport-iros25.jpg" alt="Fetch carrying a tray with a person, pose optimization and human uncertainty" loading="lazy">
+                </div>
+                <div class="pub-info">
+                    <span class="title">Human-Robot Co-Transportation using Disturbance-Aware MPC with Pose Optimization</span>
+                    <span class="meta">A. H. Raj, <b>D. M. Nguyen</b>, W. Li, X. Xiao, X. Wang <span class="venue">— IROS 2025</span></span>
+                    <span class="summary">A mobile manipulator carries objects together with a person, using disturbance-aware MPC and arm-pose optimization to stay stable under human uncertainty.</span>
+                    <span class="pub-links">
+                        <a href="https://arxiv.org/abs/2404.00514" target="_blank"><i class="fa-regular fa-file-lines"></i> paper</a>
+                    </span>
+                </div>
+            </div>
+
+            <div class="pub-card">
+                <div class="pub-media">
+                    <span class="badge-venue">Electronics 2025</span>
+                    <img class="figure" src="images/pubs/darc.jpg" alt="DARC encoder-decoder model" loading="lazy">
+                </div>
+                <div class="pub-info">
+                    <span class="title">DARC: Disturbance-Aware Redundant Control for Human–Robot Co-Transportation</span>
+                    <span class="meta">A. J. Mahmud, A. H. Raj, <b>D. M. Nguyen</b>, X. Xiao, X. Wang <span class="venue">— Electronics 14(12), 2025</span></span>
+                    <span class="summary">Uses the redundancy of a mobile manipulator's arm and a learned encoder-decoder model to reject human-induced disturbances while carrying objects together.</span>
+                    <span class="pub-links">
+                        <a href="https://doi.org/10.3390/electronics14122480" target="_blank"><i class="fa-regular fa-file-lines"></i> paper</a>
+                    </span>
+                </div>
+            </div>
+
+            <div class="pub-card">
+                <div class="pub-media">
+                    <span class="badge-venue">ICPS 2024</span>
+                    <img class="figure" src="images/pubs/uncertainty-mpc.jpg" alt="Human-robot co-transportation with Fetch" loading="lazy">
+                </div>
+                <div class="pub-info">
+                    <span class="title">Human Uncertainty-Aware MPC for Enhanced Human-Robot Collaborative Manipulation</span>
+                    <span class="meta">A. J. Mahmud, <b>D. M. Nguyen</b>, F. Veiga, X. Xiao, X. Wang <span class="venue">— ICPS 2024</span></span>
+                    <span class="summary">Model predictive control that accounts for human uncertainty when a person and a mobile manipulator carry an object together.</span>
+                    <span class="pub-links">
+                        <a href="https://cs.gmu.edu/~xiao/papers/fetch_icps.pdf" target="_blank"><i class="fa-regular fa-file-lines"></i> paper</a>
+                    </span>
+                </div>
+            </div>
+
+            <div class="pub-card">
+                <div class="pub-media">
+                    <span class="badge-venue">IROS 2023</span>
+                    <img class="figure" src="images/pubs/musohu.jpg" alt="Head-worn sensor suite and social navigation scenes" loading="lazy">
+                </div>
+                <div class="pub-info">
+                    <span class="title">Toward Human-Like Social Robot Navigation: A Large-Scale, Multi-Modal, Social Human Navigation Dataset</span>
+                    <span class="meta"><b>D. M. Nguyen</b>, M. Nazeri, A. Payandeh, A. Datar, X. Xiao <span class="venue">— IROS 2023</span></span>
+                    <span class="summary">MuSoHu: 100 km and 20 hours of egocentric, multi-modal data of humans navigating in public, collected with an open-source wearable sensor suite.</span>
+                    <span class="pub-links">
+                        <a href="https://arxiv.org/abs/2303.14880" target="_blank"><i class="fa-regular fa-file-lines"></i> paper</a>
+                        <a href="https://cs.gmu.edu/~xiao/Research/MuSoHu/" target="_blank"><i class="fa-solid fa-globe"></i> project page</a>
+                        <a href="https://github.com/RobotiXX/MuSoHu-data-collection" target="_blank"><i class="fa-brands fa-github"></i> code</a>
+                    </span>
+                </div>
+            </div>
+
+            <h2 class="pub-section" id="other">Other Publications <span class="count">3</span></h2>
+
+            <div class="pub-card">
+                <div class="pub-media">
+                    <span class="badge-venue">Springer 2022</span>
+                    <img class="figure" src="images/pubs/uav-drl.png" alt="UAV communication network" loading="lazy">
+                </div>
+                <div class="pub-info">
+                    <span class="title">Responsive Regulation of Dynamic UAV Communication Networks Based on Deep Reinforcement Learning</span>
+                    <span class="meta">R. Zhang, <b>D. M. Nguyen</b>, M. Wang, L. X. Cai, X. Shen <span class="venue">— Wireless Networks, Springer 2022</span></span>
+                    <span class="summary">Multi-agent deep RL for cooperative UAV control under communication constraints.</span>
+                    <span class="pub-links">
+                        <a href="https://doi.org/10.1007/978-3-030-98064-1_3" target="_blank"><i class="fa-regular fa-file-lines"></i> paper</a>
+                        <a href="https://github.com/aaron-nguyen/DDPG-UAV-Efficiency" target="_blank"><i class="fa-brands fa-github"></i> code</a>
+                    </span>
+                </div>
+            </div>
+
+            <div class="pub-card">
+                <div class="pub-media">
+                    <span class="badge-venue">SNAM 2022</span>
+                    <img class="figure" src="images/pubs/suicide-pathways.jpg" alt="Causal mapping process" loading="lazy">
+                </div>
+                <div class="pub-info">
+                    <span class="title">Pathways to Suicide or Collections of Vicious Cycles? Understanding the Complexity of Suicide through Causal Mapping</span>
+                    <span class="meta">P. J. Giabbanelli, K. L. Rice, M. C. Galgoczy, N. Nataraj, M. M. Brown, C. R. Harper, <b>D. M. Nguyen</b>, R. Foy <span class="venue">— Social Network Analysis and Mining, 2022</span></span>
+                    <span class="summary">Analyzes a large causal map of suicide to tell feedback loops apart from linear pathways.</span>
+                    <span class="pub-links">
+                        <a href="https://doi.org/10.1007/s13278-022-00886-9" target="_blank"><i class="fa-regular fa-file-lines"></i> paper</a>
+                    </span>
+                </div>
+            </div>
+
+            <div class="pub-card">
+                <div class="pub-media">
+                    <span class="badge-venue">ASONAM 2021</span>
+                    <img class="figure" src="images/pubs/suicide-mapping.jpg" alt="Causal map with feedback loops" loading="lazy">
+                </div>
+                <div class="pub-info">
+                    <span class="title">Mapping the Complexity of Suicide by Combining Participatory Modeling and Network Science</span>
+                    <span class="meta">P. J. Giabbanelli, M. C. Galgoczy, <b>D. M. Nguyen</b>, R. Foy, K. L. Rice, N. Nataraj, M. M. Brown, C. R. Harper <span class="venue">— ASONAM 2021</span></span>
+                    <span class="summary">Combines participatory modeling with network science to map the factors behind suicide.</span>
+                    <span class="pub-links">
+                        <a href="https://dl.acm.org/doi/10.1145/3487351.3488271" target="_blank"><i class="fa-regular fa-file-lines"></i> paper</a>
+                    </span>
+                </div>
+            </div>
+        </main>
+    </div>
+    <footer class="footer">© <span data-year></span> Duc M. Nguyen</footer>
+    <script src="assets/js/site.js"></script>
+</body>
+
+</html>
